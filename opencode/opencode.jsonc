@@ -2,6 +2,11 @@
   "$schema": "https://opencode.ai/config.json",
   // Set per machine in ~/.dotfiles/.localProfile.
   "model": "{env:OPENCODE_MODEL}",
+  "default_agent": "main",
+  "experimental": {
+    // 2 lets the orchestrator subagent start its own workers.
+    "subagent_depth": 2,
+  },
   "providers": {
     "anthropic": {
       "models": {
